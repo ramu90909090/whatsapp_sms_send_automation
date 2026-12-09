@@ -1,2 +1,4 @@
-2026/11/28-13:31:53.320 3d50 Creating DB C:\Users\rahul\Desktop\whatapp_automation\.wwebjs_auth\session-campaign-sender\Default\Extension Rules since it was missing.
-2026/11/28-13:31:53.367 3d50 Reusing MANIFEST C:\Users\rahul\Desktop\whatapp_automation\.wwebjs_auth\session-campaign-sender\Default\Extension Rules/MANIFEST-000001
+2026/12/09-15:09:01.310 197c Creating DB C:\Users\rahul\Desktop\whatapp_automation\.wwebjs_auth\session-campaign-sender\Default\Extension Rules since it was missing.
+2026/12/09-15:09:01.344 197c Reusing MANIFEST C:\Users\rahul\Desktop\whatapp_automation\.wwebjs_auth\session-campaign-sender\Default\Extension Rules/MANIFEST-000001
+2026/12/09-15:09:01.345 197c Recovering log #3
+2026/12/09-15:09:01.346 197c Reusing old log C:\Users\rahul\Desktop\whatapp_automation\.wwebjs_auth\session-campaign-sender\Default\Extension Rules/000003.log 

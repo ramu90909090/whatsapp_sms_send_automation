@@ -11,7 +11,7 @@ const SOURCE_COLLECTION = 'Bahraich';
 const AUTH_CLIENT_ID = 'campaign-sender';
 
 const CAMPAIGN_CONFIG = {
-    campaignName: 'Bahraich_Promo_Nov17_2026',
+    campaignName: 'Bahraich_Promo_Dec_2026',
 
     // 1 message ya multiple messages (ek-ek karke bheje jayenge)
     // Placeholders: {name}, {address}, {district}, {category}
@@ -31,63 +31,62 @@ const CAMPAIGN_CONFIG = {
 
 📩 *जानकारी के लिए* 'YES' *रिप्लाई करें।* 🙏`,
 
-`📦 *नमस्ते {name} जी!*
+// `📦 *नमस्ते {name} जी!*
 
-क्या आप {district} में अपने {category} स्टोर की बिक्री और लोकल पहचान बढ़ाना चाहते हैं?
+// क्या आप {district} में अपने {category} स्टोर की बिक्री और लोकल पहचान बढ़ाना चाहते हैं?
 
-🔹 *खरीद-बिक्री:* सीधे ऑनलाइन ऑर्डर और सप्लाई के लिए 👉 https://uprcart.com
-🔹 *डिजिटल सिस्टम:* बिलिंग, इन्वेंट्री, वेबसाइट, ऐप और *AI एजेंट* के लिए 👉 https://upkart.cloud
-🔹 *प्रचार:* लोकल से नेशनल लेवल तक ब्रांड प्रमोशन के लिए 👉 mail.uprcart.com
+// 🔹 *खरीद-बिक्री:* सीधे ऑनलाइन ऑर्डर और सप्लाई के लिए 👉 https://uprcart.com
+// 🔹 *डिजिटल सिस्टम:* बिलिंग, इन्वेंट्री, वेबसाइट, ऐप और *AI एजेंट* के लिए 👉 https://upkart.cloud
+// 🔹 *प्रचार:* लोकल से नेशनल लेवल तक ब्रांड प्रमोशन के लिए 👉 mail.uprcart.com
 
-📍 *एरिया:* {address}, {district}
-📲 *डेमो या रेट्स के लिए 'DEMO' लिखकर भेजें।*`,
+// 📍 *एरिया:* {address}, {district}
+// 📲 *डेमो या रेट्स के लिए 'DEMO' लिखकर भेजें।*`,
 
-`⚡ *नमस्ते {name} जी!* 🙏
+// `⚡ *नमस्ते {name} जी!* 🙏
 
-अब {district} के {category} बिज़नेस के लिए एक ही जगह पूरा डिजिटल समाधान:
+// अब {district} के {category} बिज़नेस के लिए एक ही जगह पूरा डिजिटल समाधान:
 
-1️⃣ *ऑनलाइन मार्केटप्लेस:* अपने प्रोडक्ट्स ऑनलाइन बेचें और खरीदें 👉 https://uprcart.com
-2️⃣ *कस्टम सॉफ्टवेयर व AI:* GST बिलिंग, वेबसाइट, मोबाइल/डेस्कटॉप ऐप और *AI बॉट* 👉 https://upkart.cloud
-3️⃣ *विज्ञापन प्लेटफॉर्म:* कम खर्च में ज़्यादा ग्राहकों तक पहुंचें 👉 mail.uprcart.com
+// 1️⃣ *ऑनलाइन मार्केटप्लेस:* अपने प्रोडक्ट्स ऑनलाइन बेचें और खरीदें 👉 https://uprcart.com
+// 2️⃣ *कस्टम सॉफ्टवेयर व AI:* GST बिलिंग, वेबसाइट, मोबाइल/डेस्कटॉप ऐप और *AI बॉट* 👉 https://upkart.cloud
+// 3️⃣ *विज्ञापन प्लेटफॉर्म:* कम खर्च में ज़्यादा ग्राहकों तक पहुंचें 👉 mail.uprcart.com
 
-> 💡 _समय बचाएं, मैनुअल गलतियां घटाएं और ग्रोथ तेज करें।_
+// > 💡 _समय बचाएं, मैनुअल गलतियां घटाएं और ग्रोथ तेज करें।_
 
-💬 *बात करने के लिए 'YES' रिप्लाई करें।*`,
+// 💬 *बात करने के लिए 'YES' रिप्लाई करें।*`,
 
-`🚀 *नमस्ते {name} जी!*
+// `🚀 *नमस्ते {name} जी!*
 
-{district} ({address}) में अपने {category} बिज़नेस को आगे बढ़ाने के लिए तैयार हैं?
+// {district} ({address}) में अपने {category} बिज़नेस को आगे बढ़ाने के लिए तैयार हैं?
 
-🛒 *व्यापार और सप्लाई:* https://uprcart.com
-💻 *वेबसाइट, ऐप, बिलिंग और AI:* https://upkart.cloud
-📣 *विज्ञापन और लीड्स:* mail.uprcart.com
+// 🛒 *व्यापार और सप्लाई:* https://uprcart.com
+// 💻 *वेबसाइट, ऐप, बिलिंग और AI:* https://upkart.cloud
+// 📣 *विज्ञापन और लीड्स:* mail.uprcart.com
 
-✅ तेज बिलिंग व स्टॉक कंट्रोल
-✅ स्मार्ट *AI बॉट* व ग्राहक जुड़ाव
-✅ जिले और बाहर तक ब्रांड पहुंच
+// ✅ तेज बिलिंग व स्टॉक कंट्रोल
+// ✅ स्मार्ट *AI बॉट* व ग्राहक जुड़ाव
+// ✅ जिले और बाहर तक ब्रांड पहुंच
 
-📩 *पूरी डिटेल के लिए 'INFO' रिप्लाई करें।* 🙏`,
+// 📩 *पूरी डिटेल के लिए 'INFO' रिप्लाई करें।* 🙏`,
 
-`🤝 *नमस्ते {name} जी!* 🙏
+// `🤝 *नमस्ते {name} जी!* 🙏
 
-{district} में आपके {category} प्रतिष्ठान के लिए खास बिज़नेस अपडेट:
+// {district} में आपके {category} प्रतिष्ठान के लिए खास बिज़नेस अपडेट:
 
-- *खरीदें व बेचें:* https://uprcart.com
-- *सॉफ्टवेयर, ऐप, वेबसाइट व AI बॉट:* https://upkart.cloud
-- *ब्रांड विज्ञापन:* mail.uprcart.com
+// - *खरीदें व बेचें:* https://uprcart.com
+// - *सॉफ्टवेयर, ऐप, वेबसाइट व AI बॉट:* https://upkart.cloud
+// - *ब्रांड विज्ञापन:* mail.uprcart.com
 
-> 🎯 _लोकल ग्राहकों से लेकर बड़े ऑर्डर्स तक—हर कदम पर डिजिटल सपोर्ट।_
+// > 🎯 _लोकल ग्राहकों से लेकर बड़े ऑर्डर्स तक—हर कदम पर डिजिटल सपोर्ट।_
 
-📲 *संपर्क के लिए 'YES' लिखें।*`
+// 📲 *संपर्क के लिए 'YES' लिखें।*`
     ],
 
     // 0 files ([]), 1 file (['./a.pdf']), ya multiple files (['./a.pdf', './b.mp4'])
     filePaths: [
-        'C:\\Users\\rahul\\Downloads\\gemini_generated_video_02755082.mp4',
-        'C:\\Users\\rahul\\Downloads\\Gemini_Generated_Image_laidf0laidf0laid.png',
-        'C:\\Users\\rahul\\Downloads\\gemini_generated_video_02755082.mp4',
-        'C:\\Users\\rahul\\Downloads\\gemini_generated_video_02755082.mp4',
-        'C:\\Users\\rahul\\Downloads\\gemini_generated_video_02755082.mp4'
+        './1.png',
+        './2.png'
+        // 'C:\\Users\\rahul\\Downloads\\gemini_generated_video_02755082.mp4',
+        
     ],
 
     // 'separate_after_text' -> pehle messages ek-ek karke, phir files ek-ek karke
@@ -122,7 +121,7 @@ const CAMPAIGN_CONFIG = {
     chunkSize: 200,
 
     // Anti-Ban & Rate Limits
-    dailyLimit: 50,
+    dailyLimit: 1000,
     minDelayMs: 1000,
     maxDelayMs: 2000,
     stepDelayMs: 1500,
